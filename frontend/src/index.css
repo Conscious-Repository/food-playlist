@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/* Food Playlist — Design tokens                                       */
+/* Earthy, warm palette — harvest greens, wheat golds, cream whites    */
+/* ------------------------------------------------------------------ */
+
+@theme {
+  /* ---- Palette ---- */
+  --color-background: #faf8f3;
+  --color-foreground: #1c1917;
+  --color-card: #ffffff;
+  --color-card-foreground: #1c1917;
+  --color-primary: #3d6b35;
+  --color-primary-foreground: #faf8f3;
+  --color-secondary: #f0ede4;
+  --color-secondary-foreground: #1c1917;
+  --color-muted: #f5f2eb;
+  --color-muted-foreground: #78716c;
+  --color-accent: #d4a853;
+  --color-accent-foreground: #1c1917;
+  --color-destructive: #dc2626;
+  --color-destructive-foreground: #ffffff;
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-border: #e7e5e0;
+  --color-input: #e7e5e0;
+  --color-ring: #3d6b35;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1c1917;
+
+  /* ---- Font stacks ---- */
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
